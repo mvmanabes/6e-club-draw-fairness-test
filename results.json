@@ -1,0 +1,23 @@
+{
+ "draws": 10000000,
+ "count": [
+  999182,
+  1000180,
+  999051,
+  998395,
+  1000553,
+  998971,
+  1001102,
+  1001583,
+  1000664,
+  1000319
+ ],
+ "chi_digits": 9.81,
+ "limit_digits_95": 16.92,
+ "after_six_misses": 156981,
+ "green_next_pct": 49.91,
+ "longest_miss_run": 23,
+ "serial_pairs_test": 86.7,
+ "serial_pairs_limit_95": 113.1,
+ "date": "2026-12-31"
+}
