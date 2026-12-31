@@ -1,6 +1,6 @@
-# Is a 0-9 colour draw fair? 10 million results counted
+# 6E Club draw test: is the colour draw fair?
 
-A test of the draw used by the free practice game on 6eclub.org. Every digit from 0 to 9 came up almost exactly one time in ten.
+[6E Club](https://6eclub.org/) has a free colour practice game. We ran its draw 10 million times and counted the results. Every digit from 0 to 9 came up almost exactly one time in ten.
 
 | Check | Result | A fair draw stays under (95%) |
 |---|---|---|
@@ -18,4 +18,5 @@ The draw is random, so your counts will differ a little each time. The counts of
 ## What it does not prove
 It covers the practice game only, on one computer. It says nothing about games played for money on other platforms.
 
-We run 6eclub.org. Full write-up: https://6eclub.org/blog/draw-fairness-test/
+## About
+We run [6E Club](https://6eclub.org/) at 6eclub.org. More than one website uses the name; this test covers ours only. Read the [full draw test](https://6eclub.org/blog/draw-fairness-test/).
